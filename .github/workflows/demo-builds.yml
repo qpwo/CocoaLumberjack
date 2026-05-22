@@ -44,7 +44,7 @@ jobs:
         with:
           xcode-version: ^16.4
       - uses: actions/checkout@v4
-      - uses: sersoft-gmbh/xcodebuild-action@v3
+      - uses: sersoft-gmbh/xcodebuild-action@v4
         with:
           workspace: Demos/Demos.xcworkspace
           scheme: ${{ matrix.scheme }}
