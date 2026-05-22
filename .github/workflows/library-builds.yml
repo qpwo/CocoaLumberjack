@@ -21,7 +21,7 @@ jobs:
         with:
           xcode-version: ^16.4
       - uses: actions/checkout@v4
-      - uses: sersoft-gmbh/xcodebuild-action@v3
+      - uses: sersoft-gmbh/xcodebuild-action@v4
         with:
           workspace: Xcode/Lumberjack.xcworkspace
           scheme: CocoaLumberjack-Static
@@ -40,7 +40,7 @@ jobs:
         with:
           xcode-version: ^16.4
       - uses: actions/checkout@v4
-      - uses: sersoft-gmbh/xcodebuild-action@v3
+      - uses: sersoft-gmbh/xcodebuild-action@v4
         with:
           workspace: Xcode/Lumberjack.xcworkspace
           scheme: ${{ matrix.scheme }}
